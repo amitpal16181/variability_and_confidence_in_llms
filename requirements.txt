@@ -1,0 +1,7 @@
+ollama
+sentence-transformers
+scikit-learn
+nltk
+numpy
+pandas
+matplotlib
